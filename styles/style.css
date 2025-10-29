@@ -97,4 +97,28 @@ body {
 .hero-img img {
   width: 280px;
   border-radius: 50%;
-  box-shadow: 0 4px
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* ====== Footer ====== */
+footer {
+  background: #111;
+  color: #aaa;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 14px;
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  .hero-text h2 {
+    font-size: 32px;
+  }
+  .hero-img img {
+    width: 200px;
+  }
+}
