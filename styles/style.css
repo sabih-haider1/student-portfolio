@@ -324,3 +324,63 @@ body{
   .skills-list{ grid-template-columns: 1fr; }
   .site-header{ flex-direction:column; gap:0.6rem; align-items:flex-start; }
 }
+:root{
+  --bg:#fbfdff;
+  --card:#ffffff;
+  --accent:#0ea5a4;
+  --muted:#6b7280;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:#0f172a;
+}
+
+.site-header{
+  background:#0f172a;
+  color:#fff;
+  padding:1rem;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.site-header h1{margin:0;font-size:1.1rem}
+.site-header nav a{
+  color:#d1d5db;
+  text-decoration:none;
+  margin-left:0.75rem;
+  font-size:0.95rem;
+}
+.site-header nav a:hover{color:var(--accent)}
+
+.container{
+  max-width:900px;
+  margin:2rem auto;
+  padding:0 1rem;
+}
+
+.achievements-list{
+  display:grid;
+  gap:1rem;
+}
+
+.achievement{
+  background:var(--card);
+  border-radius:8px;
+  padding:1rem;
+  box-shadow:0 6px 20px rgba(2,6,23,0.06);
+}
+
+.achievement h3{margin:0 0 0.25rem 0;font-size:1rem}
+.meta{ margin:0 0 0.5rem 0; color:var(--muted); font-size:0.9rem }
+.desc{ margin:0; color:#374151; font-size:0.95rem }
+
+.site-footer{ text-align:center; padding:1rem 0; color:var(--muted); margin-top:2rem }
+
+/* Responsive */
+@media (max-width:640px){
+  .site-header{ flex-direction:column; gap:0.6rem; align-items:flex-start; }
+}
